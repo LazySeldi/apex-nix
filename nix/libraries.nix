@@ -1,0 +1,32 @@
+pkgs: map pkgs.lib.getLib (with pkgs; [
+  stdenv.cc.cc.lib
+  dbus
+  glib
+  libglvnd
+  vulkan-loader
+  wayland
+  libxkbcommon
+  libx11
+  fontconfig
+  freetype
+  harfbuzz
+  libpng
+  zlib
+  brotli
+  elfutils
+  libxcursor
+  libxext
+  libxi
+  libxfixes
+  libxrandr
+  libxscrnsaver
+  libayatana-appindicator
+  libsecret
+  libwebp
+  pipewire
+  libpulseaudio
+  alsa-lib
+  webkitgtk_4_1
+  gtk3
+  libsoup_3
+])
